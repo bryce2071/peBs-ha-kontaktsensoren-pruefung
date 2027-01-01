@@ -1,0 +1,9 @@
+[
+ {
+  "type": "custom:pebs-kontakt-pruefung",
+  "grid_options": {
+   "columns": "full",
+   "rows": "auto"
+  }
+ }
+]
